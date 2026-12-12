@@ -1,0 +1,8 @@
+{
+  "hostname": "0.0.0.0",
+  "port": 4096,
+  "password": "1234",
+  "remote": {
+    "route": "57cd9b30fad06466"
+  }
+}

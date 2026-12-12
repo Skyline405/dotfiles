@@ -1,0 +1,138 @@
+{
+	"$schema": "https://opencode.ai/config.json",
+	"provider": {
+		// Navitel
+		"NavitelProxy": {
+			"npm": "@ai-sdk/openai-compatible",
+			"name": "NavitelProxy",
+			"options": {
+				"timeout": 3600000,
+				"baseURL": "http://192.168.236.157:4000/v1",
+				"apiKey": "{env:NAVITEL_QWEN_API_KEY}",
+				"maxConcurrency": 1 
+			},
+			"models": {
+				"NavitelQwen": {
+					"name": "Navitel Qwen",
+					"attachment": true,
+					"modalities": {
+						"input": ["text", "image"],
+						"output": ["text"]
+					},
+					"limit": {
+						"context": 200000,
+						"output": 131072
+					}
+				}
+			}
+		},
+		// QwenCloud
+		"NavitelQwenProxy": {
+			"npm": "@ai-sdk/openai-compatible",
+			"name": "NavitelQwenProxy",
+			"options": {
+				"timeout": 3600000,
+				"baseURL": "http://192.168.236.157:4000/v1",
+				"apiKey": "{env:NAVITEL_QWEN_API_KEY}"
+			},
+			"models": {
+				"qwen3.8-max": {
+					"name": "Cloud qwen3.8-max",
+					"reasoning": true,
+					"limit": {
+						"context": 983616,
+						"output": 131072
+					},
+					"attachment": true,
+					"modalities": {
+						"input": [ "text", "image" ],
+						"output": [ "text" ]
+					},
+					"options": {
+						"effort": "xhigh"
+					}
+				},
+				"qwen3.8-flash": {
+					"name": "Cloud qwen3.8-flash",
+					"reasoning": true,
+					"limit": {
+						"context": 353616,
+						"output": 131072
+					},
+					"attachment": true,
+					"modalities": {
+						"input": [ "text", "image" ],
+						"output": [ "text" ]
+					},
+					"options": {
+						"effort": "xhigh"
+					}
+				}
+			}
+		},
+		// ZvenoAI
+		"zvenoai": {
+			"npm": "@ai-sdk/openai-compatible",
+			"name": "ZvenoAI",
+			"options": {
+				"baseURL": "https://api.zveno.ai/v1",
+				"apiKey": "{env:ZVENOAI_API_KEY}",
+				"includeUsage": true
+			},
+			"models": {
+				"deepseek/deepseek-v4.1-flash-1017": {
+					"name": "DeepSeek V4.1 Flash 1017",
+					"limit": {
+						"context": 1000000,
+						"output": 131072
+					},
+					"cost": {
+						"input": 0.12,
+						"output": 1.16
+					}
+				},
+				"z-ai/glm-5.3-flash": {
+					"name": "GLM 5.3 Flash",
+					"limit": {
+						"context": 1000000,
+						"output": 131072
+					},
+					"cost": {
+						"input": 0.08,
+						"output": 0.48
+					}
+				},
+				"qwen/qwen3.8-flash": {
+					"name": "Qwen3.8 Flash",
+					"limit": {
+						"context": 1000000,
+						"output": 131072
+					},
+					"cost": {
+						"input": 0.36,
+						"output": 1.14
+					}
+				}
+			}
+		},
+		// Local
+		"lmstudio": {
+			"name": "LmStudio",
+			"npm": "@ai-sdk/openai-compatible",
+			"options": {
+				"baseURL": "http://127.0.0.1:1234/v1"
+			},
+			"models": {
+				"qwen/qwen3.8-27b": {
+					"name": "Qwen 3.8 27B"
+				},
+				"prism-ml/bonsai-27b": {
+					"name": "Bonsai 27B"
+				}
+			}
+		}
+	},
+	"mcp": {
+		"servers": {}
+	}
+}
