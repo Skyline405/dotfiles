@@ -1,0 +1,128 @@
+{
+	"workbench.tree.indent": 16,
+	"workbench.colorTheme": "One Dark Pro",
+	"workbench.iconTheme": "material-icon-theme",
+
+	"window.titleBarStyle": "native",
+	"window.customTitleBarVisibility": "never",
+	"window.menuBarVisibility": "classic",
+
+	"editor.tabSize": 2,
+	"editor.bracketPairColorization.enabled": true,
+  // "editor.guides.bracketPairs": true,
+	"editor.renderWhitespace": "all",
+	// "editor.smoothScrolling": true,
+	"editor.suggest.showSnippets": false,
+
+	"files.exclude": {
+		// "build": true,
+		// "dist": true
+	},
+
+	"explorer.incrementalNaming": "smart",
+
+	"files.associations": {
+		"*.wlp": "jsonc",
+	},
+
+	"git.openRepositoryInParentFolders": "always",
+
+	// =============== [ Telemetry ] ===============
+	"gitlens.telemetry.enabled": false,
+	"telemetry.feedback.enabled": false,
+	"telemetry.telemetryLevel": "off",
+
+	// =============== [ Material Icons ] ===============
+	"material-icon-theme.files.associations": {
+	},
+	"material-icon-theme.files.customClones": [
+		{
+			"name": "nx-project-config",
+			"base": "nx",
+			"color": "red-400",
+			"fileNames": ["project.json"],
+		},
+		{
+			"name": "tsconfig-lib",
+			"base": "tsconfig",
+			"color": "light-green-500",
+			"fileNames": ["tsconfig.lib.json"],
+		},
+		{
+			"name": "quasar-jsts",
+			"base": "quasar",
+			"color": "light-blue-500",
+			"fileNames": ["quasar.js", "quasar.ts"],
+		},
+	],
+	"material-icon-theme.folders.associations": {
+		"nls": "i18n",
+		"media": "audio",
+		"route": "routes",
+		"VehicleHistory": "archive",
+		"notification": "event",
+		"version": "resolver",
+		"store": "database",
+	},
+	"material-icon-theme.folders.customClones": [
+		{
+			"name": "folder-libs",
+			"base": "node",
+			"color": "yellow-700",
+			"folderNames": ["dispatch-libjs"]
+		}
+	],
+	
+	// langsuages icons
+	"material-icon-theme.languages.associations": {
+	},
+
+	// =============== [VIM] ===============
+	"vim.easymotion": true,
+	"vim.surround": true,
+	"vim.hlsearch": true,
+	"vim.leader": " ",
+	"vim.easymotionDimBackground": false,
+	"vim.camelCaseMotion.enable": true,
+	"vim.vimrc.enable": true,
+	"vim.useSystemClipboard": true,
+	// "vim.normalModeKeyBindings": [],
+
+	// ================ [JS] JS/TS ==============
+	"typescript.enablePromptUseWorkspaceTsdk": true,
+	"typescript.tsdk": "node_modules/typescript/lib",
+
+	"javascript.updateImportsOnFileMove.enabled": "always",
+	"typescript.updateImportsOnFileMove.enabled": "always",
+	"[prisma]": {
+		"editor.formatOnSave": true,
+		"editor.defaultFormatter": "Prisma.prisma",
+	},
+	"[jsonc]": {
+		"editor.defaultFormatter": "vscode.json-language-features"
+	},
+	"[json]": {
+		"editor.defaultFormatter": "vscode.json-language-features"
+	},
+
+	// =============== [ES] ESLint ==================
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+
+	// ================[ NX ]=======================
+	"nxConsole.showNodeVersionOnStartup": false,
+
+	// ================[ SVG ]======================
+	"svg.preview.mode": "svg",
+	"[svg]": {
+		"editor.defaultFormatter": "jock.svg"
+	},
+
+
+	"redhat.telemetry.enabled": false,
+	"antlr4.generation": {
+		"mode": "none",
+		"language": "TypeScript",
+		"listeners": true,
+		"visitors": false
+	},
+}
