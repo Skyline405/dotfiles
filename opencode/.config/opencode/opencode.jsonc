@@ -20,7 +20,14 @@
 					},
 					"capabilities": {
 						"input": ["text", "image"],
-						"output": ["text"]
+						"output": ["text"],
+						"reasoning": {
+							"supported": true,
+							"effort": ["low", "high", "xhigh"]
+						}
+					},
+					"settings": {
+						"reasoningEffort": "xhigh"
 					}
 				}
 			}
